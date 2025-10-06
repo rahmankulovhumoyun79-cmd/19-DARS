@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #e8e8e8;
+}
+
+.container {
+    display: flex;
+    gap: 120px;
+}
+
+.pink-group {
+    width: 200px;
+    height: 200px;
+}
+
+.pink {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.pink1 {
+    background: #ffb3d9;
+    transform: rotate(10deg);
+    box-shadow: -20px 30px 60px rgba(255, 179, 217, 0.5);
+    z-index: 1;
+    animation: yurishPink1 3s infinite;
+}
+
+.pink2 {
+    background: #ff66b3;
+    transform: rotate(20deg);
+    box-shadow: -25px 35px 65px rgba(255, 102, 179, 0.6);
+    z-index: 2;
+    animation: yurishPink2 3s infinite;
+}
+
+.pink3 {
+    background: #ff1493;
+    transform: rotate(25deg);
+    box-shadow: -30px 40px 70px rgba(255, 20, 147, 0.7);
+    z-index: 3;
+    animation: yurishPink3 3s infinite;
+}
+
+@keyframes yurishPink1 {
+
+    0%,
+    100% {
+        transform: rotate(10deg) translateX(0);
+    }
+
+    50% {
+        transform: rotate(10deg) translateX(40px);
+    }
+}
+
+@keyframes yurishPink2 {
+
+    0%,
+    100% {
+        transform: rotate(20deg) translateX(0);
+    }
+
+    50% {
+        transform: rotate(20deg) translateX(45px);
+    }
+}
+
+@keyframes yurishPink3 {
+
+    0%,
+    100% {
+        transform: rotate(25deg) translateX(0);
+    }
+
+    50% {
+        transform: rotate(25deg) translateX(50px);
+    }
+}
+
+.green-group {
+    position: relative;
+    width: 200px;
+    height: 200px;
+}
+
+.green {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.green1 {
+    background: #90ee90;
+    box-shadow: 0 30px 60px rgba(144, 238, 144, 0.5);
+    z-index: 1;
+    animation: kattaKichik1 3s infinite;
+}
+
+.green2 {
+    background: #32cd32;
+    top: 15px;
+    left: 15px;
+    width: 170px;
+    height: 170px;
+    box-shadow: 0 35px 65px rgba(50, 205, 50, 0.6);
+    z-index: 2;
+    animation: kattaKichik2 3s infinite;
+}
+
+@keyframes kattaKichik1 {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes kattaKichik2 {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+
+
+
+
+
